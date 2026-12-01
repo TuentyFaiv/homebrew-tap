@@ -2,28 +2,28 @@
 class Cuilo < Formula
   desc "Generate projects and code from versioned, updatable packs"
   homepage "https://cuilo.dev"
-  version "2.0.0-alpha.1"
+  version "2.0.0-alpha.2"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://dl.cuilo.dev/v#{version}/cuilo-aarch64-apple-darwin"
-      sha256 "ff22d64f685cf829aaf1a580225d62c29baa818d15619bc85720cefa34b947ca"
+      sha256 "017bdacebd59e28c9b339301fa6b0993ae8fdd3fd15fbc28dd6775f6861e9b23"
     end
     on_intel do
       url "https://dl.cuilo.dev/v#{version}/cuilo-x86_64-apple-darwin"
-      sha256 "bfdeb14a7683efec64819d0f48eab4dab1ccfe94be40d09e5cb93c13147f0c2b"
+      sha256 "55b1cd229ec780370197017d9d7ebced9d4b8087f136789c38c7080321617682"
     end
   end
 
   on_linux do
     on_arm do
       url "https://dl.cuilo.dev/v#{version}/cuilo-aarch64-unknown-linux-musl"
-      sha256 "38ab894d0712bcf71e5bc9464b5b8a16acb4d43c2bd7ceca47a946a304328664"
+      sha256 "54878f91911ba7ceb0bbd0f7333fd72d10a41b91d3e65837922157cf64505254"
     end
     on_intel do
       url "https://dl.cuilo.dev/v#{version}/cuilo-x86_64-unknown-linux-musl"
-      sha256 "26cf80398775806e53fb61a3f04e02f66daaca872a6fcc65ae16b74789c9aa25"
+      sha256 "32bc6e31836cb153192ab3615dffa75c56b0d70cb09ba4552a5abfa7daeb665f"
     end
   end
 
